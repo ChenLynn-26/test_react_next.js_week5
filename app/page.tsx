@@ -37,6 +37,10 @@ export default function Home() {
             </a>{" "}
             center.
           </p>
+          <ul className="list-disc pl-5 text-left text-base text-zinc-700 dark:text-zinc-300">
+        <li>Save and see your changes instantly.</li>
+        <li>こんにちは</li>
+      </ul>
         </div>
         <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
           <a
